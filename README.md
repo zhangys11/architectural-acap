@@ -1,5 +1,8 @@
 # Architectural ACAP: evidence and code for foundation-model ecosystems
 
+**Repository:** https://github.com/zhangys11/architectural-acap  
+**Version:** v1.0.0
+
 This repository contains the data and code accompanying:
 
 > **Opening the Core, Governing the Layers: Absorptive Capacity and the Reconfiguration of Foundation-Model Innovation Ecosystems**

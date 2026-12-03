@@ -5,6 +5,7 @@ title: "Architectural ACAP Evidence Dataset"
 version: 1.0.0
 date-released: 2026-12-02
 license: CC-BY-4.0
+repository-code: "https://github.com/zhangys11/architectural-acap"
 authors:
   - family-names: Zhang
     given-names: Yinsheng
