@@ -1,13 +1,6 @@
 # Architectural ACAP: evidence and code for foundation-model ecosystems
 
-**Repository:** https://github.com/zhangys11/architectural-acap  
-**Version:** v1.0.0
-
 This repo studies architectural absorptive capacity: how the representation, interdependence and interfaces of technological artifacts shape a provider's capacity to evaluate, integrate and develop external innovations. It contains a curated archival evidence set, a PR cohort, documentary source cards, case supplements and the numerical model related to this topic.
-
-The repository accompanies:
-
-> **Opening the Core, Governing the Layers: Absorptive Capacity and the Reconfiguration of Foundation-Model Innovation Ecosystems**
 
 ## What is here
 
