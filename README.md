@@ -3,11 +3,11 @@
 **Repository:** https://github.com/zhangys11/architectural-acap  
 **Version:** v1.0.0
 
-This repository contains the data and code accompanying:
+This repo studies architectural absorptive capacity: how the representation, interdependence and interfaces of technological artifacts shape a provider's capacity to evaluate, integrate and develop external innovations. It contains a curated archival evidence set, a PR cohort, documentary source cards, case supplements and the numerical model related to this topic.
+
+The repository accompanies:
 
 > **Opening the Core, Governing the Layers: Absorptive Capacity and the Reconfiguration of Foundation-Model Innovation Ecosystems**
-
-The package studies **architectural absorptive capacity**: how the representation, interdependence and interfaces of technological artifacts shape a provider's capacity to evaluate, integrate and develop external innovations. It contains a curated archival evidence set, a PR cohort, documentary source cards, case supplements, an R6 mechanism supplement, and the numerical model used in the paper.
 
 ## What is here
 
