@@ -1,0 +1,4 @@
+repo_role,prs,merged,closed_unmerged,open,eligible_90d,merged_90d,closed_unmerged_90d,open_90d,censored_90d,merge_rate_90d,ci_low,ci_high
+shared,87524,43070,26755,17699,52116,27714,13503,4497,35411,0.5318,0.5275,0.5361
+provider,3809,1910,907,992,2559,1287,631,531,1250,0.5029,0.4836,0.5223
+successor,2252,1683,506,63,1746,1319,362,8,506,0.7554,0.7347,0.775

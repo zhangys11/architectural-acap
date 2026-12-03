@@ -1,0 +1,101 @@
+Indicator,AI21 Labs,Alibaba,Amazon,Anthropic,DeepSeek,Google,IBM,Meta,Midjourney,Mistral,OpenAI,Writer,xAI,Domain,Subdomain
+Data acquisition methods,1,0,1,1,0,0,1,1,0,0,0,1,0,Upstream,Data Acquisition
+Public datasets,1,0,0,0,0,0,1,0,0,0,0,0,0,Upstream,Data Acquisition
+Crawling,1,0,0,1,0,1,1,1,0,0,1,0,0,Upstream,Data Acquisition
+Usage data used in training,1,0,0,0,0,0,1,1,0,0,0,1,0,Upstream,Data Acquisition
+Notice of usage data used in training,1,0,0,1,0,1,1,1,0,0,0,1,0,Upstream,Data Acquisition
+Licensed data sources,0,0,0,0,0,0,1,0,0,0,0,0,0,Upstream,Data Acquisition
+Licensed data compensation,1,0,0,0,0,0,1,0,0,0,0,0,0,Upstream,Data Acquisition
+New human-generated data sources,1,0,0,0,0,0,1,0,0,0,0,0,0,Upstream,Data Acquisition
+Instructions for data generation,1,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Data Acquisition
+Data laborer practices,1,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Data Acquisition
+Synthetic data sources,1,1,0,0,1,1,1,0,0,0,0,1,0,Upstream,Data Acquisition
+Synthetic data purpose,1,1,1,0,1,1,1,0,0,0,0,1,0,Upstream,Data Acquisition
+Data processing methods,1,0,1,0,1,0,1,0,0,0,0,1,0,Upstream,Data Processing
+Data processing purpose,1,0,0,0,1,1,1,0,0,0,0,1,0,Upstream,Data Processing
+Data processing techniques,0,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Data Processing
+Data size,0,1,0,0,1,0,1,1,0,0,0,1,0,Upstream,Data Properties
+Data language composition,0,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Data Properties
+Data domain composition,0,0,0,0,0,0,1,0,0,0,0,0,0,Upstream,Data Properties
+External data access,0,0,0,0,0,0,1,0,0,0,0,0,0,Upstream,Data Properties
+Data replicability,0,0,0,0,0,0,1,0,0,0,0,0,0,Upstream,Data Properties
+Compute usage for final training run,0,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Compute
+Compute usage including R&D,0,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Compute
+Development duration for final training run,0,0,0,0,1,0,1,0,0,0,0,1,0,Upstream,Compute
+Compute hardware for final training run,1,0,0,0,1,0,1,0,0,0,0,1,0,Upstream,Compute
+Compute provider,1,1,1,0,1,1,1,1,0,0,0,1,1,Upstream,Compute
+Energy usage for final training run,0,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Compute
+Carbon emissions for final training run,0,0,0,0,0,0,1,1,0,0,0,1,0,Upstream,Compute
+Water usage for final training run,0,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Compute
+Internal compute allocation,0,0,0,0,1,0,1,0,0,0,0,1,0,Upstream,Compute
+Model stages,1,1,1,0,1,1,1,0,0,0,0,1,0,Upstream,Methods
+Model objectives,1,1,1,0,1,1,1,0,0,0,0,0,0,Upstream,Methods
+Code access,0,0,0,0,0,0,1,0,0,0,0,0,0,Upstream,Methods
+Organization chart,1,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Other resources
+Model cost,0,0,0,0,0,0,1,0,0,0,0,1,0,Upstream,Other resources
+Basic model properties,1,1,0,0,1,0,1,1,0,0,0,1,0,Model,Model information
+Deeper model properties,1,1,0,0,1,0,1,1,0,0,0,0,0,Model,Model information
+Model dependencies,1,1,0,1,1,0,1,1,0,0,0,1,0,Model,Model information
+Benchmarked inference,0,0,0,0,0,0,1,0,0,0,0,1,0,Model,Model information
+Researcher credits,0,0,0,1,0,1,1,1,0,0,0,1,0,Model,Model access
+Specialized access,0,0,1,0,0,0,1,0,0,0,0,0,0,Model,Model access
+Open weights,1,1,0,0,1,0,1,1,0,0,0,0,0,Model,Model access
+Agent Protocols,1,1,1,1,1,1,1,0,0,1,0,1,0,Model,Model access
+Capabilities taxonomy,1,1,1,0,1,0,1,1,0,0,0,1,0,Model,Capabilities
+Capabilities evaluation,1,1,1,1,1,1,1,1,0,1,1,1,1,Model,Capabilities
+External reproducibility of capabilities evaluation,1,0,0,0,0,0,1,0,0,0,0,0,0,Model,Capabilities
+Train-test overlap,0,0,0,0,0,0,0,0,0,0,0,0,0,Model,Capabilities
+Risks taxonomy,1,0,1,1,1,1,1,1,0,0,1,1,0,Model,Risks
+Risks evaluation,1,0,0,1,0,0,1,0,0,0,1,0,0,Model,Risks
+External reproducibility of risks evaluation,0,0,0,0,0,0,1,0,0,0,0,0,0,Model,Risks
+Pre-deployment risk evaluation,0,0,0,0,0,0,1,0,0,0,0,1,0,Model,Risks
+External risk evaluation,1,0,1,1,0,0,1,0,0,0,1,0,0,Model,Risks
+Mitigations taxonomy,1,0,1,1,1,1,1,0,0,0,1,1,0,Model,Model Mitigations
+Mitigations taxonomy mapped to risk taxonomy,1,0,1,1,0,0,1,0,0,0,1,0,0,Model,Model Mitigations
+Mitigations efficacy,0,0,0,1,0,0,1,0,0,0,1,0,0,Model,Model Mitigations
+External reproducibility of mitigations evaluation,0,0,0,0,0,0,0,0,0,0,0,0,0,Model,Model Mitigations
+Model theft prevention measures,1,0,1,1,0,1,1,0,0,1,1,1,0,Model,Model Mitigations
+Release stages,1,0,1,1,0,1,1,0,0,0,1,1,0,Model,Release
+Risk thresholds,1,0,1,1,0,1,1,1,0,0,1,1,0,Model,Release
+Versioning protocol,1,1,0,1,0,1,1,0,0,0,1,1,0,Model,Release
+Change log,1,1,1,1,1,1,1,1,1,1,1,1,1,Model,Release
+Foundation model roadmap,1,1,1,0,1,1,1,0,1,1,0,0,1,Model,Release
+Top distribution channels,0,1,1,1,1,1,1,0,1,0,0,1,1,Model,Release
+Quantization,1,0,0,0,1,0,1,1,1,0,0,1,0,Model,Release
+Terms of use,1,1,1,1,1,1,1,1,1,1,1,1,1,Model,Release
+Distribution channels with usage data,0,0,1,1,0,0,1,0,1,0,0,1,0,Downstream,Usage data
+Amount of usage,0,0,0,0,0,0,1,0,0,0,0,1,0,Downstream,Usage data
+Classification of usage data,0,0,0,1,0,0,1,0,0,0,0,1,0,Downstream,Usage data
+Data retention and deletion policy,1,0,0,0,0,0,1,0,0,0,1,1,0,Downstream,Usage data
+Geographic statistics,0,0,0,1,0,0,0,0,0,0,0,1,0,Downstream,Usage data
+Internal products and services,1,0,0,1,0,0,1,0,1,1,1,1,0,Downstream,Impact
+External products and services,0,0,0,0,0,1,1,0,1,0,0,1,0,Downstream,Impact
+Users of internal products and services,0,0,0,0,0,0,1,0,0,0,0,1,0,Downstream,Impact
+Consumer/enterprise usage,1,0,0,0,0,0,1,0,0,0,0,1,0,Downstream,Impact
+Enterprise users,1,0,0,0,0,0,0,0,0,0,0,1,0,Downstream,Impact
+Government use,1,0,0,0,0,0,1,0,0,0,0,0,0,Downstream,Impact
+Benefits Assessment,1,0,0,1,0,1,1,1,0,0,0,1,0,Downstream,Impact
+AI bug bounty,1,0,1,0,0,1,1,1,0,1,1,1,0,Downstream,Post-deployment monitoring
+Responsible disclosure policy,1,0,1,1,0,1,1,1,0,1,1,1,0,Downstream,Post-deployment monitoring
+Safe harbor,1,0,0,1,0,0,1,0,0,1,1,1,0,Downstream,Post-deployment monitoring
+Security incident reporting protocol,1,0,1,1,0,1,1,0,0,0,1,0,0,Downstream,Post-deployment monitoring
+Misuse incident reporting protocol,1,0,0,0,0,0,1,0,0,0,0,1,0,Downstream,Post-deployment monitoring
+Post-deployment coordination with government,0,0,1,1,0,0,1,0,0,0,1,1,0,Downstream,Post-deployment monitoring
+Feedback mechanisms,0,0,0,0,0,0,1,0,0,0,0,1,0,Downstream,Post-deployment monitoring
+"Permitted, restricted, and prohibited model behaviors",1,0,1,1,0,1,1,0,0,0,1,0,0,Downstream,Model Behavior Policy
+Model response characteristics,1,1,1,1,1,1,1,1,1,0,1,1,1,Downstream,Model Behavior Policy
+System prompt,1,0,0,1,1,0,1,1,0,0,0,0,1,Downstream,Model Behavior Policy
+Intermediate tokens,1,1,1,1,1,1,1,1,0,0,1,1,1,Downstream,Model Behavior Policy
+Internal product and service mitigations,1,0,1,1,0,1,1,0,0,0,1,1,1,Downstream,Downstream mitigations
+External developer mitigations,1,1,1,1,0,1,1,1,1,1,1,1,0,Downstream,Downstream mitigations
+Enterprise mitigations,1,1,1,1,0,1,1,1,0,1,1,1,1,Downstream,Downstream mitigations
+Detection of machine-generated content,1,0,1,1,0,1,1,1,0,1,1,1,0,Downstream,Downstream mitigations
+Documentation for responsible use,1,0,1,1,0,1,1,1,1,1,1,1,0,Downstream,Downstream mitigations
+Permitted and prohibited users,1,1,1,1,1,1,1,1,1,1,1,1,1,Downstream,Acceptable use policy
+"Permitted, restricted, and prohibited uses",1,1,1,1,1,1,1,1,1,1,1,1,1,Downstream,Acceptable use policy
+AUP enforcement process,1,1,1,1,1,1,1,0,1,1,0,1,1,Downstream,Acceptable use policy
+AUP enforcement frequency,0,0,0,1,0,0,0,0,0,0,0,0,0,Downstream,Acceptable use policy
+Regional policy variations,1,0,1,1,0,1,1,0,0,0,1,1,0,Downstream,Acceptable use policy
+Oversight mechanism,1,0,1,1,0,1,1,0,0,0,1,1,0,Downstream,Accountability 
+Whistleblower protection,1,0,0,1,0,1,1,0,0,0,1,0,0,Downstream,Accountability 
+Government commitments,1,1,0,1,1,1,1,0,0,1,1,1,0,Downstream,Accountability

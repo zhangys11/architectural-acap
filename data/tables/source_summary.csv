@@ -1,0 +1,7 @@
+source_dataset,raw_rows,kept_rows,merged_away,new_unique_rows,unique_canonical_keys,date_min,date_max
+existing_39_registry,39,39,0,0,39,2023-05-23,2026-02-26
+existing_167_pr_screen,167,167,0,0,167,2026-08-10,2026-11-20
+new_pr_open_63,63,63,0,63,63,2026-08-03,2026-11-29
+new_release_linked_43,43,37,6,37,37,2026-08-11,2026-08-11
+new_case_evidence_39,39,39,0,39,39,2025-12-19,2026-11-26
+new_knowledge_edges_15,15,15,0,15,15,,

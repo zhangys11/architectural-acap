@@ -1,0 +1,26 @@
+{
+  "H1a_coupling": {
+    "n": 830,
+    "concordance": 0.706
+  },
+  "H1a_interface": {
+    "n": 830,
+    "concordance": 0.704
+  },
+  "H1a_crosslayer": {
+    "n": 830,
+    "concordance": 0.703
+  },
+  "H1a_module": {
+    "n": 830,
+    "concordance": 0.706
+  },
+  "H1b_external": {
+    "n": 830,
+    "concordance": 0.708
+  },
+  "H1c_validation": {
+    "n": 830,
+    "concordance": 0.706
+  }
+}

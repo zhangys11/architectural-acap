@@ -1,0 +1,30 @@
+table,rows,columns,unit,primary_key,license,description
+evidence_records.csv,360,45,record,record_id,CC BY 4.0 (compilation); public GitHub/release records,"Canonical evidence records across six source families (39 registry, 167 merged PRs, 63 open PRs, 37 release links, 39 governance events, 15 knowledge edges)."
+pr_full_status.csv,93613,28,pull request,pr_id,CC BY 4.0 (compilation); GitHub public metadata,"All-state PR cohort for 42 repositories; PRs created 2025-12-02..2026-12-01, outcome at 2026-12-02."
+affiliation_audit.csv,100,18,pull request,unit_id,CC BY 4.0 (compilation); public profiles,Public-account affiliation audit for 63 open PRs and 37 unique release-linked PRs.
+lineage_validation.csv,8,10,seed model,seed_model,CC BY 4.0 (derived); phylogeny CC BY 4.0,Eight seed models: manuscript descendant count vs independent phylogeny snapshot.
+lineage_family_metrics.csv,8,8,model family,family,CC BY 4.0 (derived); phylogeny CC BY 4.0,Family-level node and relation counts from the phylogeny snapshot.
+fmti_scores_2025.csv,100,16,provider-indicator,Indicator,CC BY 4.0,"FMTI December 2025 indicator scores, 100 indicators x 13 providers."
+fmti_provider_scores.csv,13,11,provider,fmti_provider,CC BY 4.0 (derived),Provider-level FMTI domain means and access/release subdomain means.
+epoch_lineage_controls.csv,8,11,seed model,seed_model,CC BY 4.0,Epoch AI controls for the eight seed models.
+swh_origins.csv,12,9,repository origin,repo,SWH API terms,Targeted Software Heritage origin/visit/snapshot metadata for 12 repositories.
+modelscope_models.csv,8,12,seed model,model_id,ModelScope platform terms; model licenses vary,ModelScope metadata for eight seed models.
+openalex_references.csv,10,10,reference,label,CC0 1.0 (OpenAlex metadata),OpenAlex metadata for ten core references used in the paper.
+openweights_catalog.csv,334,4,catalog record,id,"CC BY 4.0; AI-generated, discovery only",OpenWeights 2026 Atlas catalog records.
+external_sources.csv,31,10,resource,resource,Mixed; see license column,"Verified inventory of downloaded external resources (SHA256, license, retrieval date)."
+review_events.csv,507,11,review,review_id,CC BY 4.0 (compilation); GitHub public metadata,Individual public PR review events for 167 merged and 63 open PRs.
+review_summary.csv,230,23,pull request,pr_key,CC BY 4.0 (compilation); GitHub public metadata,"PR-level review coverage, approvals, review latency and review-before-merge flags."
+pr_features.csv,830,29,pull request,pr_key,CC BY 4.0 (compilation); GitHub public metadata,"Stratified PR sample with changed files, code size, test-file and review features."
+mechanism_evidence_matrix.csv,16,7,source-mechanism pair,"(source_id, mechanism)",CC BY 4.0 (derived),Source-to-mechanism coding matrix; documentary evidence only.
+r6_supplement.csv,4,13,evidence,evidence_id,CC BY 4.0 (compilation); source text remains with publishers,"R6 mechanism evidence: Arcee/MergeKit, MOPD, Open-MOPD, NVIDIA diffusion; not in 360."
+case_supplement.csv,6,13,case event,evidence_id,CC BY 4.0 (compilation); source text remains with publishers,"Post-freeze case evidence: PipelineRL, InstructLab community model/modularization, Granite modularity, Mistral preview."
+documentary_sources.csv,16,12,source document,id,CC BY 4.0 (compilation); source text remains with publishers,Pilot documentary source cards for mechanism tracing.
+pr_features_improved.csv,830,58,pull request,pr_key,CC BY 4.0 (derived),"PR sample with path-based interface, cross-layer and coupling measures."
+pr_hypothesis_models_v2.csv,68,11,model term,"(model, term)",CC BY 4.0 (derived),Improved H1/H2 logit estimates and odds ratios.
+pr_hypothesis_cox.csv,20,9,model term,"(model, term)",CC BY 4.0 (derived),Cause-specific Cox estimates for time to merge.
+pr_features_analysis.csv,830,34,pull request,pr_key,CC BY 4.0 (derived),Analysis-ready PR sample with derived complexity variables and outcomes.
+pr_hypothesis_models.csv,49,8,model term,"(model, term)",CC BY 4.0 (derived),Exploratory H1/H2 logistic coefficients and odds ratios.
+network_by_repo.csv,41,8,repository,repo,CC BY 4.0 (derived),Repository-level contributor concentration and cross-repo participation.
+network_top_brokers.csv,41,4,repository,repo,CC BY 4.0 (derived),Repository projection betweenness and shared-author edges.
+dedupe_log.csv,7,7,action,canonical_key,CC BY 4.0,Record-level dedupe and related-URL actions.
+source_summary.csv,6,8,source family,source_dataset,CC BY 4.0,Raw vs kept counts for the six evidence source families.

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and the companion manuscript."
+type: dataset
+title: "Architectural ACAP Evidence Dataset"
+version: 1.0.0
+date-released: 2026-12-02
+license: CC-BY-4.0
+authors:
+  - family-names: Zhang
+    given-names: Yinsheng
+keywords:
+  - architectural absorptive capacity
+  - recursive absorption
+  - foundation models
+  - innovation ecosystems
+  - open weights
+  - pull requests
+abstract: "Multi-table evidence package for a study of layer-specific absorptive capacity in foundation-model ecosystems."

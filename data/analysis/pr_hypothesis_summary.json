@@ -1,0 +1,23 @@
+{
+  "N": 830,
+  "H1": {
+    "n": 830,
+    "pseudo_r2": 0.2934,
+    "aic": 850.65
+  },
+  "H2": {
+    "n": 830,
+    "pseudo_r2": 0.4396,
+    "aic": 678.56
+  },
+  "H2b": {
+    "n": 830,
+    "pseudo_r2": 0.1688,
+    "aic": 988.0
+  },
+  "formulas": {
+    "H1": "merged_90d ~ log_files + log_changes + module_count + draft + C(author_association) + C(repo_group) + C(month)",
+    "H2": "merged_90d ~ log_changes + test_files_changed + reviewed + approved + test_files_changed:log_changes + C(repo_group) + C(month)",
+    "H2b": "merged_90d ~ log_changes + test_files_changed + reviewed + test_files_changed:log_changes + C(repo_group) + C(month)"
+  }
+}

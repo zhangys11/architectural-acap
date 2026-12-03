@@ -1,0 +1,18 @@
+{
+  "prs": 93613,
+  "authors": 14900,
+  "repos": 41,
+  "provider_prs_by_shared_authors": 0.312,
+  "shared_prs_by_provider_authors": 0.0474,
+  "cross_group_authors": 275,
+  "share_authors_multi_repo": 0.1474,
+  "share_prs_multi_repo": 0.3435,
+  "share_authors_cross_group": 0.0185,
+  "share_prs_cross_group": 0.0666,
+  "top1pct_author_pr_share": 0.3526,
+  "median_author_prs": 1.0,
+  "mean_author_prs": 6.28,
+  "cross_group_switch_share": 0.5927,
+  "repo_edges": 319,
+  "top_broker": "huggingface/transformers"
+}

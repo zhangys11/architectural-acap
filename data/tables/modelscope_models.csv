@@ -1,0 +1,9 @@
+model_id,status,name,downloads,stars,license,license_name,created_time,last_updated,tasks,architectures,url
+Qwen/Qwen2.5-7B,ok,Qwen2.5-7B,260560,43,apache-2.0,,1726436853,1727277458,text-generation,Qwen2ForCausalLM,https://modelscope.cn/models/Qwen/Qwen2.5-7B
+Qwen/Qwen3-8B,ok,Qwen3-8B,9263049,503,apache-2.0,,1745834265,1753546353,text-generation,Qwen3ForCausalLM,https://modelscope.cn/models/Qwen/Qwen3-8B
+LLM-Research/Meta-Llama-3.1-8B,ok,Meta-Llama-3.1-8B,41656,36,llama3.1,,1721751424,1729125883,text-generation,LlamaForCausalLM,https://modelscope.cn/models/LLM-Research/Meta-Llama-3.1-8B
+google/gemma-2-9b,ok,gemma-2-9b,1059,1,gemma,,1745284909,1745285111,text-generation,Gemma2ForCausalLM,https://modelscope.cn/models/google/gemma-2-9b
+deepseek-ai/DeepSeek-V2-Lite,ok,DeepSeek-V2-Lite,139753,9,other,,1716195937,1721996336,text-generation,DeepseekV2ForCausalLM,https://modelscope.cn/models/deepseek-ai/DeepSeek-V2-Lite
+allenai/OLMo-2-1124-7B,ok,OLMo-2-1124-7B,1322,1,apache-2.0,,1736508509,1736509111,,Olmo2ForCausalLM,https://modelscope.cn/models/allenai/OLMo-2-1124-7B
+ibm-granite/granite-3.0-8b-instruct,ok,granite-3.0-8b-instruct,831,0,apache-2.0,,1738981900,1738982453,text-generation,GraniteForCausalLM,https://modelscope.cn/models/ibm-granite/granite-3.0-8b-instruct
+AI21Labs/Jamba-v0.1,ok,Jamba-v0.1,646,0,apache-2.0,,1741418861,1741419578,text-generation,JambaForCausalLM,https://modelscope.cn/models/AI21Labs/Jamba-v0.1

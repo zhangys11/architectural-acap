@@ -1,0 +1,8 @@
+source_dataset,source_file,source_row,canonical_key,disposition,merged_into_record_id,reason
+new_release_linked_43,data/release_linked_pr_candidates.csv,1,gh:allenai/olmo-core#900,merged_into_existing,EV167-073,same repo + PR already present in existing_167; release metadata merged
+new_release_linked_43,data/release_linked_pr_candidates.csv,2,gh:allenai/olmo-core#899,merged_into_existing,EV167-072,same repo + PR already present in existing_167; release metadata merged
+new_release_linked_43,data/release_linked_pr_candidates.csv,3,gh:allenai/olmo-core#843,merged_into_existing,EV167-098,same repo + PR already present in existing_167; release metadata merged
+new_release_linked_43,data/release_linked_pr_candidates.csv,4,gh:allenai/olmo-core#881,merged_into_existing,EV167-085,same repo + PR already present in existing_167; release metadata merged
+new_release_linked_43,data/release_linked_pr_candidates.csv,5,gh:allenai/olmo-core#816,merged_into_existing,EV167-113,same repo + PR already present in existing_167; release metadata merged
+new_release_linked_43,data/release_linked_pr_candidates.csv,6,gh:allenai/olmo-core#802,merged_into_existing,EV167-115,same repo + PR already present in existing_167; release metadata merged
+new_case_evidence_39,data/case_evidence.csv,15,case:E015,kept_related_url,CASE-015,"URL also appears in existing_39 (EV39-023), but event type/date differ; not a duplicate event"

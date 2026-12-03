@@ -1,0 +1,9 @@
+adoption_scope_group,infrastructure,model_layer,unknown,total
+contribution_surface,58,0,3,61
+coverage,4,1,0,5
+provider_governance,10,3,0,13
+provider_infrastructure,240,0,0,240
+provider_model_or_release,6,11,0,17
+provider_module,0,1,0,1
+provider_training,0,18,0,18
+shared_or_downstream,5,0,0,5

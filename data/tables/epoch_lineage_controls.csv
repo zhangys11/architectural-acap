@@ -1,0 +1,9 @@
+seed_model,descendants_2026_11_20,third_party_accounts,effective_publishers,epoch_model,organization,epoch_release_date,model_accessibility,parameters,training_compute_flop,match_status
+Llama-3.1-8B,3232,3230,38.6,Llama 3.1-8B,Meta AI,2024-07-23,Open weights (restricted use),8000000000.0,1.224e+24,exact_normalized_contains
+Qwen2.5-7B,2010,2006,23.69,Qwen2.5-7B,Alibaba,2024-09-19,Open weights (unrestricted),7610000000.0,8.2188e+23,exact_normalized_contains
+Mistral-7B-v0.3,942,941,19.41,,,,,,,not_found_in_epoch
+Gemma-2-9B,457,456,13.21,Gemma 2 9B,Google DeepMind,2024-06-24,Open weights (restricted use),9000000000.0,4.32e+23,exact_normalized_contains
+DeepSeek-V2-Lite,54,54,21.13,,,,,,,not_found_in_epoch
+OLMo-2-7B,56,53,6.07,,,,,,,not_found_in_epoch
+Granite-3.0-8B,11,10,5.56,Granite 3.0 8B,IBM,2024-10-21,Open weights (unrestricted),8100000000.0,5.832e+23,exact_normalized_contains
+Jamba-v0.1,12,12,7.2,,,,,,,not_found_in_epoch

@@ -1,0 +1,17 @@
+file,rows,columns,description
+affiliation_by_source.csv,2,6,affiliation by source
+affiliation_overall.csv,4,2,affiliation overall
+analysis_manifest.csv,16,4,analysis manifest
+cohort_by_ecosystem.csv,8,13,cohort by ecosystem
+cohort_by_repo_group.csv,2,13,cohort by repo group
+cohort_by_role.csv,3,13,cohort by role
+cohort_overall.csv,1,10,cohort overall
+cohort_time_to_merge.csv,2,4,cohort time to merge
+cross_source_overlap.csv,3,7,cross source overlap
+evidence_by_adoption_scope.csv,8,5,evidence by adoption scope
+evidence_by_source_affiliation.csv,6,8,evidence by source affiliation
+evidence_by_source_layer.csv,6,5,evidence by source layer
+network_by_repo.csv,41,8,network by repo
+network_top_brokers.csv,41,4,network top brokers
+review_coverage.csv,2,10,review coverage
+supplementary_sources.csv,5,5,supplementary sources

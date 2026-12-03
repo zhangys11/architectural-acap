@@ -1,0 +1,14 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Yinsheng Zhang
+
+The compilation, original coding and documentation in the `data/` directory are
+licensed under CC BY 4.0. You may share and adapt the material for any purpose,
+provided appropriate credit is given, a link to the license is provided, and
+changes are indicated.
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source tables retain their upstream licenses and terms. See `data/manifest.csv`
+and `data/tables/external_sources.csv`. GitHub and Hugging Face metadata remain
+subject to the respective platform terms.
