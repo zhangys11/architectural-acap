@@ -55,14 +55,6 @@ python3 code/model_two_layer.py
 
 See `docs/REPRODUCTION.md` for the environment and commands; `data/README.md` is the detailed table guide.
 
-## Data and code availability
-
-The dataset is versioned as `Technovation_Architectural_ACAP_Dataset_v1.0` (2026-12-02). Source metadata remain subject to their upstream terms; the compilation and original coding are released under CC BY 4.0. Code is released under the MIT license. See `LICENSE-DATA` and `LICENSE-CODE`.
-
-## Citation
-
-Use `CITATION.cff`. For the manuscript, cite the paper and the dataset version. A DOI will be added after archival deposition.
-
 ## Scope notes
 
 - Public GitHub/Hugging Face records are observational. They document public traces, not private attempts or the full population of absorption events.
